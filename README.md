@@ -1,6 +1,6 @@
 # Hi 👋🏼 My name is Serge</h1>
 
-I help Fortune 500 companies realize their digital brands, experiences, tools and or workflows byway of a Bachelor's in Finance, a Master's in Computer Science and a really nice custom keyboard ⌨️
+I help Fortune 500 companies manifest their digital brands, experiences, tools and or workflows byway of a Bachelor's in Finance, a Master's in Computer Science and a really nice custom keyboard ⌨️
 <br/><br/>
 
 ### 🛠️ Tech Stack
