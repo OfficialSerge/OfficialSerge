@@ -1,5 +1,6 @@
 # Hi 👋🏼 My name is Serge</h1>
-I specialize in Full Stack Development with a focus on **Typescript**, **React**, **Tailwindcss** and **Nextjs**. I'm a certified AWS Associate Solutions Architect with experience building scalable web applications, integrating APIs, and optimizing performance across the stack. I also like low-level, compiled programming languages and enjoy writing performant, lean **C/C++** code using my favorite text editor, **Vim**.
+
+I help Fortune 500 companies realize their digital brands, experiences, tools and or workflows byway of a Bachelor's in Finance, a Master's in Computer Science and a really nice custom keyboard ⌨️
 <br/><br/>
 
 ### 🛠️ Tech Stack
@@ -28,11 +29,11 @@ I specialize in Full Stack Development with a focus on **Typescript**, **React**
 ### 📚 Relevant Coursework (UIUC)
 <details>
   <summary>CS 431 – Embedded Systems</summary>
-  Programmed ESP32 bipedal using C++ and FreeRTOS real-time operating system to detect and avoid nearby obstacles.
+  Embedded Systems, rate monotonic scheduling, signal processing, PID controls, C/C++.
 </details>
 <details>
   <summary>CS 411 – Database Systems</summary>
-  Studied database management, SQL query optimization, data indexing schemes, transaction processing and failover.
+  Examination of the logical organization of database systems, relational data models, SQL.
 </details>
 <details>
   <summary>CS 483 – Applied Parallel Programming</summary>
@@ -44,8 +45,8 @@ I specialize in Full Stack Development with a focus on **Typescript**, **React**
 </details>
 <details>
   <summary>CS 423 – Operating Systems</summary>
-  Explored CPU and memory virtualization, filesystems, wrote Linux drivers in C using procfs filesystem and ioctl.
+  Operating system design, kernel module development, memory and virtualization, C/C++.
 </details><br/>
 
 ### ✉️ Contact
-You can contact me at [sergiupod@outlook.com](mailto:sergiupod@outlook.com)
+Not the worst way to reach me: [sergiupod@gmail.com](mailto:sergiupod@gmail.com)
